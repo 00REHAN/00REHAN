@@ -1,6 +1,6 @@
 # Rehan Saleem
 
-**Embedded systems & hardware** · ECE at MIT Manipal
+**Embedded systems & hardware**
 
 I build firmware for electric karts, robots, and microcontroller prototypes. I’m most at home where C/C++ meets sensors, buses, and a bench full of hardware.
 

@@ -9,7 +9,13 @@ I build firmware for electric karts, robots, and microcontroller prototypes. I�
 ### [Electric Kart DAQ v2](https://github.com/00REHAN/daq_prototype_v2)
 ESP32-S3 firmware that collects Hall, IMU, and CAN BMS data, logs it to microSD, and sends telemetry over LoRa and ESP-NOW. Built for Team Karting Manipal.
 
-[![DAQ v2 signal flow: sensors and CAN feed an ESP32-S3 connected to microSD, LoRa, and ESP-NOW](https://raw.githubusercontent.com/00REHAN/daq_prototype_v2/main/docs/daq-v2-signal-flow.svg)](https://github.com/00REHAN/daq_prototype_v2)
+<a href="https://github.com/00REHAN/daq_prototype_v2#dashboard-and-design-references"><img src="https://raw.githubusercontent.com/00REHAN/daq_prototype_v2/main/docs/media/dashboard-demo.jpg" alt="Powered-on electric kart dashboard in demo mode" width="580"></a>
+
+*Dashboard bench demo. On-screen values are demo readings.*
+
+<a href="https://github.com/00REHAN/daq_prototype_v2/blob/main/docs/media/daq-wiring-schematic.jpg"><img src="https://raw.githubusercontent.com/00REHAN/daq_prototype_v2/main/docs/media/daq-wiring-schematic.jpg" alt="DAQ wiring schematic" width="235"></a> <a href="https://github.com/00REHAN/daq_prototype_v2/blob/main/docs/media/kart-system-flowchart.jpg"><img src="https://raw.githubusercontent.com/00REHAN/daq_prototype_v2/main/docs/media/kart-system-flowchart.jpg" alt="Electric kart electrical system flowchart showing DAQ connections" width="235"></a>
+
+[Wiring schematic](https://github.com/00REHAN/daq_prototype_v2/blob/main/docs/media/daq-wiring-schematic.jpg) · [Kart electrical system flowchart](https://github.com/00REHAN/daq_prototype_v2/blob/main/docs/media/kart-system-flowchart.jpg) · [DAQ signal-flow diagram](https://github.com/00REHAN/daq_prototype_v2#how-the-data-moves)
 
 ### [Gait Rover](https://github.com/00REHAN/gait_rover)
 Mechanical CAD for a human-following research rover: chassis, drivetrain mounts, and an adjustable camera mast.

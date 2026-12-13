@@ -22,6 +22,10 @@ Mechanical CAD for a human-following research rover: chassis, drivetrain mounts,
 
 <a href="https://github.com/00REHAN/gait_rover"><img src="https://raw.githubusercontent.com/00REHAN/gait_rover/main/CAD/assembly/Gaitrover_Assembly_Package_v1/Gaitrover_Assembly_v1/Gaitrover_Assembly_Preview.png" alt="CAD render of the Gait Rover chassis and drivetrain assembly" width="480"></a>
 
+<a href="https://github.com/00REHAN/gait_rover#adjustable-camera-mast"><img src="https://raw.githubusercontent.com/00REHAN/gait_rover/main/docs/images/adjustable-camera-mast.png" alt="Gait Rover adjustable camera mast CAD showing both heights, the camera tilt mount, and the base" width="540"></a>
+
+*Adjustable camera mast, shown at 2.5 ft and 3.5 ft.*
+
 ### [STM32H7 Traffic Controller](https://github.com/00REHAN/stm32h7_traffic_light_system)
 A four-lane tabletop controller built in register-level C, with adjustable signal timing, pedestrian requests, and an IR-triggered emergency mode.
 

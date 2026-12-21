@@ -1,6 +1,8 @@
-<a href="https://github.com/00REHAN/tt-4bit-counter"><img width="100%" src="./assets/counter.svg" alt="Rehan Saleem — RTL, embedded systems and robotics. Animated 4-bit counter from 00 to 15."></a>
+<h1>Rehan Saleem</h1>
 
-<p>I’m an electronics and communication engineering student building a <strong><a href="https://github.com/00REHAN/protocol-emulator-asic">programmable protocol emulator</a></strong> for Jane Street’s ASIC competition. The program counter passes its simulation tests. I’m now connecting it to instruction memory in Verilog.</p>
+<p>I’m an electronics and communication engineering student working on digital IC design, embedded systems and robotics.</p>
+
+<p>Right now I’m working on a <strong><a href="https://github.com/00REHAN/protocol-emulator-asic">programmable protocol emulator</a></strong> for Jane Street’s ASIC competition. The program counter passes its simulation tests. I’m now connecting it to instruction memory in Verilog.</p>
 
 <table>
   <tr>

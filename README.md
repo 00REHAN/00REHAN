@@ -6,6 +6,14 @@
 
 <table>
   <tr>
+    <td width="40%"><a href="https://gds-viewer.tinytapeout.com/?pdk=ihp-sg13cmos5l&model=https%3A%2F%2F00rehan.github.io%2Ftt-mini-protocol-engine%2Ftinytapeout.oas"><img width="100%" src="https://raw.githubusercontent.com/00REHAN/tt-mini-protocol-engine/main/images/routing-3d.webp" alt="3D detail of the programmable engine’s metal routing"></a></td>
+    <td>
+      <strong><a href="https://github.com/00REHAN/tt-mini-protocol-engine">Programmable GPIO engine ASIC</a></strong>
+      <p>I built a five-instruction Verilog engine that changes pulse timing as you rewrite its 16-byte program. I verified three waveforms in one simulation and took the design through layout and gate-level testing on IHP 130 nm.</p>
+      <a href="https://raw.githubusercontent.com/00REHAN/tt-mini-protocol-engine/main/images/layout.webp">2D layout</a> · <a href="https://gds-viewer.tinytapeout.com/?pdk=ihp-sg13cmos5l&model=https%3A%2F%2F00rehan.github.io%2Ftt-mini-protocol-engine%2Ftinytapeout.oas">Explore in 3D</a> · <a href="https://github.com/00REHAN/tt-mini-protocol-engine/actions/runs/50926456502">Build results</a>
+    </td>
+  </tr>
+  <tr>
     <td width="40%"><a href="https://github.com/00REHAN/tt-4bit-counter"><img width="100%" src="https://raw.githubusercontent.com/00REHAN/tt-4bit-counter/main/docs/images/routing.webp" alt="Metal routing over the counter’s standard cells"></a></td>
     <td>
       <strong><a href="https://github.com/00REHAN/tt-4bit-counter">4-bit counter ASIC</a></strong>
@@ -41,6 +49,7 @@
 <summary>Design files and test results</summary>
 
 <ul>
+  <li>GPIO engine · <a href="https://github.com/00REHAN/tt-mini-protocol-engine#three-programs-one-simulation">Waveforms</a> · <a href="https://github.com/00REHAN/tt-mini-protocol-engine/tree/main/development/verification">Cocotb tests and reference model</a> · <a href="https://github.com/00REHAN/tt-mini-protocol-engine#physical-implementation">Timing report</a></li>
   <li>Counter · <a href="https://raw.githubusercontent.com/00REHAN/tt-4bit-counter/main/docs/images/rtl.webp">Synthesised circuit</a> · <a href="https://raw.githubusercontent.com/00REHAN/tt-4bit-counter/main/docs/images/waveform.webp">Simulation waveform</a> · <a href="https://github.com/00REHAN/tt-4bit-counter/actions/workflows/test.yaml">RTL tests</a></li>
   <li>Kart · <a href="https://raw.githubusercontent.com/00REHAN/daq_prototype_v2/main/docs/media/kart-system-flowchart.jpg">Electrical system</a> · <a href="https://github.com/00REHAN/daq_prototype_v2#how-the-data-moves">Signal flow</a> · <a href="https://raw.githubusercontent.com/00REHAN/daq_prototype_v2/main/docs/media/dashboard-demo.jpg">Dashboard in demo mode</a></li>
   <li>Rover · <a href="https://raw.githubusercontent.com/00REHAN/gait_rover/main/docs/images/adjustable-camera-mast.png">Mast dimensions</a> · <a href="https://github.com/00REHAN/gait_rover/blob/main/CAD/Gaitrover_Adjustable_Mast_CAD_v1/README.md">Assembly notes</a></li>

@@ -14,7 +14,7 @@
     </td>
   </tr>
   <tr>
-    <td width="40%"><a href="https://github.com/00REHAN/tt-4bit-counter"><img width="100%" src="https://raw.githubusercontent.com/00REHAN/00REHAN/main/assets/up-counter.svg" alt="Four-bit synchronous up counter with Q3 through Q0 counting from 0 to F and wrapping to 0"></a></td>
+    <td width="40%"><a href="https://github.com/00REHAN/tt-4bit-counter"><img width="100%" src="https://raw.githubusercontent.com/00REHAN/00REHAN/main/assets/counter-rtl.webp" alt="Yosys RTL schematic of the four-bit counter with synchronous reset and a feedback adder"></a></td>
     <td>
       <strong><a href="https://github.com/00REHAN/tt-4bit-counter">4-bit counter ASIC</a></strong>
       <p>I took a Verilog counter through Tiny Tapeout’s IHP 130 nm flow. The layout passed DRC and LVS, and static timing met 50 MHz at all three corners.</p>

@@ -37,11 +37,17 @@
       <a href="https://github.com/00REHAN/gait_rover/tree/main/CAD">Assembly files</a> · <a href="https://github.com/00REHAN/gait_rover#adjustable-camera-mast">Camera mast</a>
     </td>
   </tr>
+  <tr>
+    <td width="40%"><a href="https://github.com/00REHAN/stm32h7_traffic_light_system"><img width="100%" src="https://raw.githubusercontent.com/00REHAN/stm32h7_traffic_light_system/main/docs/images/hardware-prototype.webp" alt="Four-lane traffic light prototype with STM32H7 board, signal LEDs and LCD"></a></td>
+    <td>
+      <strong><a href="https://github.com/00REHAN/stm32h7_traffic_light_system">STM32H7 traffic controller</a></strong>
+      <p>I wrote the register-level C firmware for a four-lane model intersection. Four potentiometers simulate traffic demand, setting each green light to 5–20 seconds. The controller also handles pedestrian requests and an IR emergency override.</p>
+      <a href="https://github.com/00REHAN/stm32h7_traffic_light_system/blob/main/docs/HARDWARE.md">Hardware wiring</a> · <a href="https://github.com/00REHAN/stm32h7_traffic_light_system/blob/main/docs/BEHAVIOR.md">Firmware logic</a>
+    </td>
+  </tr>
 </table>
 
 <h3>Other projects</h3>
-
-<p><strong><a href="https://github.com/00REHAN/stm32h7_traffic_light_system">STM32H7 traffic controller</a></strong> · A four-lane tabletop intersection with pedestrian requests and an IR emergency override. I wrote the firmware in register-level C. <a href="https://github.com/00REHAN/stm32h7_traffic_light_system/blob/main/docs/images/hardware-prototype.webp">See the prototype</a></p>
 
 <p><strong><a href="https://github.com/00REHAN/GICXER-dental-assistant">GICXER</a></strong> · A dental cement mixer with nine speed settings. A phone controls the servo through an ESP32.</p>
 

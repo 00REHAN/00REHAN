@@ -30,7 +30,7 @@
     </td>
   </tr>
   <tr>
-    <td width="40%"><a href="https://github.com/00REHAN/gait_rover"><img width="100%" src="https://raw.githubusercontent.com/00REHAN/gait_rover/main/CAD/assembly/Gaitrover_Assembly_Package_v1/Gaitrover_Assembly_v1/Gaitrover_Assembly_Preview.png" alt="CAD assembly of the chassis and drivetrain"></a></td>
+    <td width="40%"><a href="https://github.com/00REHAN/gait_rover"><img width="100%" src="https://raw.githubusercontent.com/00REHAN/gait_rover/main/docs/images/adjustable-camera-mast.png" alt="Gait Rover adjustable camera mast in its retracted and extended positions"></a></td>
     <td>
       <strong><a href="https://github.com/00REHAN/gait_rover">Gait Rover</a></strong>
       <p>For a rover that follows a person, I designed the chassis, motor mounts and an adjustable camera mast. The mast extends from 2.5 to 3.5 ft.</p>
